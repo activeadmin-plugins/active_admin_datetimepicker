@@ -185,10 +185,10 @@ colors, not `$aa-datetimepicker-accent-color`.
 
 ## Page objects
 
-Page objects for tests, built on [active_admin_page_objects](https://github.com/activeadmin-plugins/active_admin_page_objects) 2.x. They are optional and need ActiveAdmin 4. 2.x is not on RubyGems yet, so add it to your test group from GitHub:
+Page objects for tests, built on [active_admin_page_objects](https://github.com/activeadmin-plugins/active_admin_page_objects) 2.x. They are optional and need ActiveAdmin 4.0.0.beta23 or later. 2.x is not on RubyGems yet, so add it to your test group from GitHub:
 
 ```ruby
-gem 'active_admin_page_objects', github: 'activeadmin-plugins/active_admin_page_objects', branch: 'restructure-vanilla-v4'
+gem 'active_admin_page_objects', github: 'activeadmin-plugins/active_admin_page_objects', tag: 'v2.0.0.beta1'
 ```
 
 Then require the file from your spec helper:
